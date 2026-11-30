@@ -334,12 +334,12 @@ function build() {
   // Facts (prices, ratings) are duplicated from page copy — update here when tour prices change.
   workerCode += `const LLMS_MVT = \`# MyVivaTour — Vietnam Tours for Australian Travellers
 
-> Australian-focused Vietnam tour operator (myvivatour.com). All prices in AUD, land-only unless stated (international airfare excluded, domestic Vietnam flights included where listed). Rated 5.0/5 from 250+ TripAdvisor reviews — Travellers' Choice 2026, Top 6% of Hanoi tour operators. Contact: info@myvivatour.com · WhatsApp +84 974 036 614.
+> Australian-focused Vietnam tour operator (myvivatour.com). All prices in AUD per person. The 10-day Escape tour includes return international flights from Sydney, Melbourne, Brisbane, Adelaide or Perth; the Happy Tours packages exclude international airfare (domestic Vietnam flights included where listed). Rated 5.0/5 from 250+ TripAdvisor reviews — Travellers' Choice 2026, Top 6% of Hanoi tour operators. Contact: info@myvivatour.com · WhatsApp +84 974 036 614.
 
 ## Landing Pages
 
-- [10-Day All-Inclusive Vietnam Holiday from Australia](https://escape.myvivatour.com/): Hanoi, Ha Long Bay, Hoi An, Ho Chi Minh City & Mekong Delta. From $2,099 AUD including hotels, meals, guides and domestic flights.
-- [Vietnam Holiday Packages — Honeymoon, Family, Luxury Cruise](https://happytours.myvivatour.com/): Three curated tours — Honeymoon from $2,070, Family from $676, Luxury Cruise from $1,379 AUD. Hotels, meals & domestic flights included.
+- [10-Day All-Inclusive Vietnam Holiday from Australia](https://escape.myvivatour.com/): Hanoi, Ha Long Bay, Hoi An, Ho Chi Minh City & Mekong Delta. From $2,099 AUD per person including return international flights from Australia, hotels, most meals, guides and domestic flights.
+- [Vietnam Holiday Packages — Honeymoon, Family, Luxury Cruise](https://happytours.myvivatour.com/): Three curated tours — Honeymoon from $2,070, Family from $676, Luxury Cruise from $1,379 AUD per person. Hotels, meals & domestic flights included; international airfare not included.
 
 ## Company
 
