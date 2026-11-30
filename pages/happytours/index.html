@@ -73,7 +73,7 @@
     <link rel="dns-prefetch" href="https://api.web3forms.com">
 
     <!-- Open Graph Tags -->
-    <meta property="og:title" content="Vietnam Tour Packages from $676 AUD | MyVivaTour 2026">
+    <meta property="og:title" content="Vietnam Tour Packages from $676 AUD pp | MyVivaTour 2026">
     <meta property="og:description" content="Honeymoon, Family, or Luxury Cruise — pick your Vietnam holiday from Australia. All-inclusive, ★5.0/250 TripAdvisor reviews.">
     <meta property="og:image" content="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/hero-halong-cruise.jpg">
     <meta property="og:image:width" content="1200">
@@ -85,7 +85,7 @@
 
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Vietnam Tour Packages from $676 AUD | MyVivaTour">
+    <meta name="twitter:title" content="Vietnam Tour Packages from $676 AUD pp | MyVivaTour">
     <meta name="twitter:description" content="Honeymoon, Family, or Luxury Cruise — Vietnam holidays from Australia. All-inclusive, ★5.0/250 reviews.">
     <meta name="twitter:image" content="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/hero-halong-cruise.jpg">
 
@@ -109,7 +109,7 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
-    <title>Vietnam Tour Packages from $676 AUD | MyVivaTour 2026</title>
+    <title>Vietnam Tour Packages from $676 AUD pp | MyVivaTour 2026</title>
 
     <style>
         * {
@@ -3638,9 +3638,9 @@
       "@context": "https://schema.org",
       "@type": "WebPage",
       "dateModified": "2026-11-30",
-      "name": "Vietnam Tour Packages from $676 AUD | MyVivaTour",
+      "name": "Vietnam Tour Packages from $676 AUD pp | MyVivaTour",
       "url": "https://happytours.myvivatour.com",
-      "description": "Vietnam holiday packages from $676 AUD. Hotels, meals, domestic flights & guides included; international airfare not included.",
+      "description": "Vietnam holiday packages from $676 AUD per person. Hotels, meals, domestic flights & guides included; international airfare not included.",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [".hero-content", ".pricing-header"]
@@ -4647,11 +4647,11 @@
                             <p class="field-hint">Tap your preferred package — we'll tailor the quote</p>
                             <div class="booking-tour-selector" role="radiogroup" aria-label="Tour interest">
                                 <input type="radio" id="tour_honeymoon" name="tour_interest" value="VHM10 - Honeymoon (10 days · $2,070 AUD)" data-tour-code="VHM10" data-tour-name="Vietnam Honeymoon Trip — 10 Days">
-                                <label for="tour_honeymoon"><span class="tour-radio-icon" aria-hidden="true">💕</span> Honeymoon · 10d · $2,070 <span class="tour-code-badge">VHM10</span></label>
+                                <label for="tour_honeymoon"><span class="tour-radio-icon" aria-hidden="true">💕</span> Honeymoon · 10d · $2,070 AUD pp <span class="tour-code-badge">VHM10</span></label>
                                 <input type="radio" id="tour_family" name="tour_interest" value="V7 - Overlook Vietnam Family (7 days · $676 AUD)" data-tour-code="V7" data-tour-name="Overlook Vietnam Family Tour — 7 Days">
-                                <label for="tour_family"><span class="tour-radio-icon" aria-hidden="true">👨‍👩‍👧</span> Family · 7d · $676 <span class="tour-code-badge">V7</span></label>
+                                <label for="tour_family"><span class="tour-radio-icon" aria-hidden="true">👨‍👩‍👧</span> Family · 7d · $676 AUD pp <span class="tour-code-badge">V7</span></label>
                                 <input type="radio" id="tour_luxury" name="tour_interest" value="VLU10 - Luxury & Unique Vietnam (10 days · $1,379 AUD)" data-tour-code="VLU10" data-tour-name="Luxury &amp; Unique Vietnam — 10 Days">
-                                <label for="tour_luxury"><span class="tour-radio-icon" aria-hidden="true">✨</span> Luxury Cruise · 10d · $1,379 <span class="tour-code-badge">VLU10</span></label>
+                                <label for="tour_luxury"><span class="tour-radio-icon" aria-hidden="true">✨</span> Luxury Cruise · 10d · $1,379 AUD pp <span class="tour-code-badge">VLU10</span></label>
                                 <input type="radio" id="tour_notsure" name="tour_interest" value="Not sure - help me choose" data-tour-code="" data-tour-name="Not sure — help me choose">
                                 <label for="tour_notsure"><span class="tour-radio-icon" aria-hidden="true">🤔</span> Not sure — help me choose</label>
                             </div>
@@ -5479,9 +5479,17 @@
             }
             // Show helper panel ONLY when "Not sure" is picked; hide for any other choice
             if (helperPanel) helperPanel.classList.toggle('is-visible', isNotSure);
-            // Pre-fill message textarea ONLY if it's still empty (don't overwrite visitor's own text)
-            if (messageEl && !messageEl.value.trim() && tourCode) {
-                messageEl.value = "I'm interested in the " + tourName + " (" + tourCode + ") package. ";
+            // Pre-fill the message with a starter line, but only while the visitor hasn't written their
+            // own text: an empty box, or the exact starter we put there for a previous selection (so
+            // switching tours after a deep link doesn't leave a message asking about the old tour).
+            if (messageEl) {
+                const current = messageEl.value;
+                const ownText = current.trim() && current !== messageEl.dataset.autoStarter;
+                if (!ownText) {
+                    const starter = tourCode ? "I'm interested in the " + tourName + " (" + tourCode + ") package. " : '';
+                    messageEl.value = starter;
+                    messageEl.dataset.autoStarter = starter;
+                }
             }
             return { code: tourCode, name: tourName };
         }
@@ -5513,12 +5521,20 @@
 
         // Ad deep links: ?tour=honeymoon|family|luxury (or #tour-<key>) pre-selects that tour in the
         // quote form and lands the visitor on the tour's own section, so each ad group can point at
-        // one tour instead of the three-way chooser.
+        // one tour instead of the three-way chooser. A valid ?tour= wins over the hash; the chosen
+        // tour drives both the form selection and the scroll target.
         (function () {
-            var params = new URLSearchParams(window.location.search);
-            var fromHash = (window.location.hash.match(/^#tour-(honeymoon|family|luxury)$/) || [])[1];
-            var key = (params.get('tour') || fromHash || '').toLowerCase();
-            if (['honeymoon', 'family', 'luxury'].indexOf(key) === -1) return;
+            var TOURS = ['honeymoon', 'family', 'luxury'];
+            var fromQuery = (new URLSearchParams(window.location.search).get('tour') || '').toLowerCase();
+            var fromHash = (window.location.hash.match(/^#tour-([a-z]+)$/) || [])[1] || '';
+            var key = TOURS.indexOf(fromQuery) !== -1 ? fromQuery : (TOURS.indexOf(fromHash) !== -1 ? fromHash : '');
+            if (!key) return;
+            // The browser already scrolls to a matching hash; scroll ourselves only when it doesn't match.
+            var needScroll = fromHash !== key;
+            function scrollToTour() {
+                var section = document.getElementById('tour-' + key);
+                if (section) section.scrollIntoView({ block: 'start' });
+            }
             function apply() {
                 var radio = document.getElementById('tour_' + key);
                 if (!radio) return;
@@ -5526,9 +5542,10 @@
                 var info = syncTourPrefillUI(radio) || {};
                 window.dataLayer = window.dataLayer || [];
                 window.dataLayer.push({ event: 'tour_deeplink', tour_interest: key, tour_code: info.code || '', tour_id: info.code || '' });
-                if (!fromHash) {
-                    var section = document.getElementById('tour-' + key);
-                    if (section) section.scrollIntoView({ block: 'start' });
+                if (needScroll) {
+                    scrollToTour();
+                    // a non-matching hash can still be applied by the browser after load; re-assert once
+                    if (fromHash) window.addEventListener('load', function () { setTimeout(scrollToTour, 0); }, { once: true });
                 }
             }
             if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply);
