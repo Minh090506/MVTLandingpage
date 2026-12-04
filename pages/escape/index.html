@@ -51,7 +51,7 @@
     <!-- Mark JS as loaded synchronously so CSS scroll-reveal rules can safely hide content until observer fires.
          Without this, the .section-reveal / card opacity:0 baseline would persist if JS failed or was slow. -->
     <script>document.documentElement.classList.add('js');</script>
-    <meta name="description" content="10-day Vietnam tour from Australia — $2,099 AUD. Hanoi, Ha Long Bay, Hoi An, Saigon, Mekong. Flights, hotels, meals & guides included.">
+    <meta name="description" content="10-day Vietnam tour from Australia — $2,099 AUD per person. Hanoi, Ha Long Bay, Hoi An, Saigon, Mekong. Flights, hotels, meals & guides included.">
     <meta name="keywords" content="Vietnam tour from Australia, Vietnam holiday package, Vietnam tours 2026, 10 day Vietnam tour, all inclusive Vietnam tour, Vietnam tour package Australia, Ha Long Bay tour, Hanoi tour, Ho Chi Minh City tour, Hoi An tour, Mekong Delta tour, Vietnam guided tour, small group Vietnam tour, Vietnam travel deal, cheap Vietnam tour Australia, budget Vietnam holiday, luxury Vietnam tour, Vietnam flights included, Vietnam hotel package, Vietnamese food tour, Vietnam culture tour, Southeast Asia tour from Australia, Vietnam adventure tour, Vietnam sightseeing, book Vietnam tour online, best Vietnam tour operator, affordable Vietnam holiday, Vietnam family tour, Vietnam honeymoon package, MyVivaTour, Vietnam holiday 2026, Vietnam travel package, Vietnam group tour, Ha Long Bay cruise, Cu Chi Tunnels tour, Vietnam all inclusive holiday, Australian Vietnam tour, Saigon tour, Vietnam beach holiday, Hue Imperial City tour, Vietnam and Cambodia tour, Vietnam tour with meals included, guided Vietnam holiday, Vietnam tour deals 2026, best time visit Vietnam, Vietnam tour operator Australia, Escape Australia">
 
     <!-- Geo & Audience Targeting -->
@@ -73,8 +73,8 @@
     <link rel="dns-prefetch" href="https://api.web3forms.com">
 
     <!-- Open Graph Tags -->
-    <meta property="og:title" content="10-Day Vietnam Tour from $2,099 AUD | MyVivaTour 2026">
-    <meta property="og:description" content="Vietnam holiday from Australia — $2,099 AUD all-inclusive. Hanoi, Ha Long Bay, Hoi An, Saigon, Mekong. Flights + hotels + guides.">
+    <meta property="og:title" content="10-Day Vietnam Tour from $2,099 AUD pp | MyVivaTour 2026">
+    <meta property="og:description" content="Vietnam holiday from Australia — $2,099 AUD per person, all-inclusive. Hanoi, Ha Long Bay, Hoi An, Saigon, Mekong. Flights + hotels + guides.">
     <meta property="og:image" content="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/hero-halong-cruise.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -85,8 +85,8 @@
 
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="10-Day Vietnam Tour from $2,099 AUD | MyVivaTour">
-    <meta name="twitter:description" content="Vietnam holiday from Australia — $2,099 AUD all-inclusive. Hanoi, Ha Long Bay, Hoi An, Saigon. Flights + hotels + guides.">
+    <meta name="twitter:title" content="10-Day Vietnam Tour from $2,099 AUD pp | MyVivaTour">
+    <meta name="twitter:description" content="Vietnam holiday from Australia — $2,099 AUD per person, all-inclusive. Hanoi, Ha Long Bay, Hoi An, Saigon. Flights + hotels + guides.">
     <meta name="twitter:image" content="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/hero-halong-cruise.jpg">
 
     <!-- Geo & Language -->
@@ -109,7 +109,7 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
-    <title>10-Day Vietnam Tour from $2,099 AUD | MyVivaTour 2026</title>
+    <title>10-Day Vietnam Tour from $2,099 AUD pp | MyVivaTour 2026</title>
 
     <style>
         * {
@@ -155,6 +155,12 @@
         h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); line-height: 1.1; }
         h2 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; margin-bottom: 1.5rem; }
         h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+
+        /* Legal modal headings are styled paragraphs (not h2/h3) so the page outline stays the tour content */
+        .legal-title { font-family: 'Playfair Display', serif; font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; line-height: 1.2; }
+        .legal-h { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; }
+        .price-unit { font-size: 0.7em; font-weight: 600; opacity: 0.85; }
+        .page-updated { opacity: 0.7; font-size: 0.85rem; margin-bottom: 0.5rem; }
         h4 { font-size: 1.25rem; }
 
         p { margin-bottom: 1rem; color: var(--text-light); }
@@ -746,12 +752,12 @@
         .highlight-card h3 { color: white; }
         .highlight-card p { color: rgba(255,255,255,0.85); }
 
-        .highlight-card[data-bg="flights"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-halong-bay.jpg'); }
-        .highlight-card[data-bg="hotel"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-halong-cruise.jpg'); }
-        .highlight-card[data-bg="meals"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-coconut-boat.jpg'); }
-        .highlight-card[data-bg="guides"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hanoi-cyclo.jpg'); }
-        .highlight-card[data-bg="transfers"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hanoi-street.jpg'); }
-        .highlight-card[data-bg="upgrades"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hoian-sunset.jpg'); }
+        .highlight-card[data-bg="flights"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-halong-bay.jpg?width=800&quality=70'); }
+        .highlight-card[data-bg="hotel"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-halong-cruise.jpg?width=800&quality=70'); }
+        .highlight-card[data-bg="meals"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-coconut-boat.jpg?width=800&quality=70'); }
+        .highlight-card[data-bg="guides"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hanoi-cyclo.jpg?width=800&quality=70'); }
+        .highlight-card[data-bg="transfers"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hanoi-street.jpg?width=800&quality=70'); }
+        .highlight-card[data-bg="upgrades"]::before { background-image: url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hoian-sunset.jpg?width=800&quality=70'); }
 
         .highlight-card.visible {
             opacity: 1;
@@ -2663,7 +2669,8 @@
         "https://facebook.com/myvivatour",
         "https://instagram.com/myvivatour",
         "https://youtube.com/@myvivatour",
-        "https://tiktok.com/@myvivatour"
+        "https://tiktok.com/@myvivatour",
+        "https://www.tripadvisor.com/Attraction_Review-g293924-d29687552-Reviews-My_Viva_Tour-Hanoi.html"
       ],
       "contactPoint": {
         "@type": "ContactPoint",
@@ -2677,7 +2684,7 @@
         "@type": "OfferCatalog",
         "name": "Vietnam Tour Packages",
         "itemListElement": [
-          {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "Escape Australia - 10 Day Vietnam Tour"}, "price": "2099", "priceCurrency": "AUD"},
+          {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "Escape Australia - 10 Day Vietnam Tour"}, "price": "2099", "priceCurrency": "AUD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "2099", "priceCurrency": "AUD", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitText": "person"}}},
           {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "Vietnam Honeymoon Package"}, "availability": "https://schema.org/PreOrder"},
           {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "Vietnam Family Tour"}, "availability": "https://schema.org/PreOrder"},
           {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "Luxury Vietnam Cruise Tour"}, "availability": "https://schema.org/PreOrder"}
@@ -2716,6 +2723,7 @@
         "@type": "Offer",
         "price": "2099",
         "priceCurrency": "AUD",
+        "priceSpecification": {"@type": "UnitPriceSpecification", "price": "2099", "priceCurrency": "AUD", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitText": "person"}},
         "availability": "https://schema.org/InStock",
         "validFrom": "2026-01-01",
         "priceValidUntil": "2026-12-31",
@@ -2861,9 +2869,10 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
+      "dateModified": "2026-11-30",
       "name": "Escape Australia - 10 Day Vietnam Tour | MyVivaTour",
       "url": "https://escape.myvivatour.com",
-      "description": "10-Day All-Inclusive Vietnam Tour from $2,099 AUD. Flights, hotels, meals & guides included.",
+      "description": "10-Day All-Inclusive Vietnam Tour from $2,099 AUD per person. Flights, hotels, meals & guides included.",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [".hero-content", ".pricing-header"]
@@ -2889,7 +2898,7 @@
           "item": {
             "@type": "TouristTrip",
             "name": "Base Package",
-            "offers": {"@type": "Offer", "price": "2099", "priceCurrency": "AUD"}
+            "offers": {"@type": "Offer", "price": "2099", "priceCurrency": "AUD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "2099", "priceCurrency": "AUD", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitText": "person"}}}
           }
         },
         {
@@ -2898,7 +2907,7 @@
           "item": {
             "@type": "TouristTrip",
             "name": "Super 4-Star Package",
-            "offers": {"@type": "Offer", "price": "2389", "priceCurrency": "AUD"}
+            "offers": {"@type": "Offer", "price": "2389", "priceCurrency": "AUD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "2389", "priceCurrency": "AUD", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitText": "person"}}}
           }
         },
         {
@@ -2907,7 +2916,7 @@
           "item": {
             "@type": "TouristTrip",
             "name": "Luxury 5-Star Package",
-            "offers": {"@type": "Offer", "price": "2779", "priceCurrency": "AUD"}
+            "offers": {"@type": "Offer", "price": "2779", "priceCurrency": "AUD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "2779", "priceCurrency": "AUD", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitText": "person"}}}
           }
         },
         {
@@ -2916,7 +2925,7 @@
           "item": {
             "@type": "TouristTrip",
             "name": "Private Tour Package",
-            "offers": {"@type": "Offer", "price": "2369", "priceCurrency": "AUD"}
+            "offers": {"@type": "Offer", "price": "2369", "priceCurrency": "AUD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "2369", "priceCurrency": "AUD", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitText": "person"}}}
           }
         }
       ]
@@ -2966,7 +2975,6 @@
         <div class="hero-parallax-layer">
             <img class="hero-bg-img" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/hero-halong-cruise.jpg?width=1280&quality=72" srcset="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/hero-halong-cruise.jpg?width=640&quality=70 640w, https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/hero-halong-cruise.jpg?width=828&quality=70 828w, https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/hero-halong-cruise.jpg?width=1280&quality=72 1280w, https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/hero-halong-cruise.jpg?width=1920&quality=75 1920w" sizes="100vw" alt="" fetchpriority="high" decoding="sync" width="1920" height="1080" aria-hidden="true">
             <video class="hero-bg-video" muted loop playsinline preload="none"
-                   poster="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/hero-halong-cruise.jpg?width=1280&quality=72"
                    aria-hidden="true" onplaying="this.parentElement.classList.add('hero-video-on')">
                 <source data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/hero-halong-loop.mp4" type="video/mp4">
             </video>
@@ -2975,12 +2983,12 @@
             <h1>10-Day All-Inclusive Vietnam Holiday from Australia</h1>
             <p class="hero-subtitle">Hanoi · Ha Long Bay · Hoi An · Saigon · Mekong Delta</p>
             <div class="price-badge">
-                From <span class="price-old">$2,350</span> $2,099 AUD
+                From $2,099 AUD <span class="price-unit">per person</span>
             </div>
 
             <!-- Trust Bar -->
             <div class="hero-trust-bar">
-                <a href="https://www.tripadvisor.com.vn/Attraction_Review-g293924-d29687552-Reviews-My_Viva_Tour-Hanoi.html" target="_blank" rel="noopener" class="trust-pill">
+                <a href="https://www.tripadvisor.com.au/Attraction_Review-g293924-d29687552-Reviews-My_Viva_Tour-Hanoi.html" target="_blank" rel="noopener" class="trust-pill">
                     <span class="trust-stars">★★★★★</span>
                     <strong><span class="count-up" data-target="5.0" data-decimals="1">5.0</span></strong>
                     · <span class="count-up" data-target="250" data-decimals="0">250</span> Reviews on TripAdvisor
@@ -3031,13 +3039,13 @@
             <p class="text-center opacity-75 mb-5 section-reveal">Discover the heart and soul of Vietnam</p>
             <div class="destination-grid" data-stagger-group>
                 <div class="destination-card">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/dest-hanoi.jpg" alt="Hanoi">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/dest-hanoi.jpg?width=800&quality=70" alt="Hanoi">
                     <div class="destination-overlay">
                         <div class="destination-name">Hanoi</div>
                     </div>
                 </div>
                 <div class="destination-card">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/live-dest-halong-poster.jpg" alt="Ha Long Bay">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/live-dest-halong-poster.jpg?width=800&quality=70" alt="Ha Long Bay">
                     <video class="living-photo" muted loop playsinline preload="none" aria-hidden="true"
                            data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/live-dest-halong.mp4"
                            onplaying="this.parentElement.classList.add('lp-on')"></video>
@@ -3046,25 +3054,25 @@
                     </div>
                 </div>
                 <div class="destination-card">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/dest-hoian.jpg" alt="Hoi An">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/dest-hoian.jpg?width=800&quality=70" alt="Hoi An">
                     <div class="destination-overlay">
                         <div class="destination-name">Hoi An</div>
                     </div>
                 </div>
                 <div class="destination-card">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/dest-hcmc.jpg" alt="Ho Chi Minh City">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/dest-hcmc.jpg?width=800&quality=70" alt="Ho Chi Minh City">
                     <div class="destination-overlay">
                         <div class="destination-name">Ho Chi Minh City</div>
                     </div>
                 </div>
                 <div class="destination-card">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hcmc-temple.jpg" alt="Cu Chi Tunnels">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hcmc-temple.jpg?width=800&quality=70" alt="Cu Chi Tunnels">
                     <div class="destination-overlay">
                         <div class="destination-name">Cu Chi Tunnels</div>
                     </div>
                 </div>
                 <div class="destination-card">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/dest-mekong.jpg" alt="Mekong Delta">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/dest-mekong.jpg?width=800&quality=70" alt="Mekong Delta">
                     <div class="destination-overlay">
                         <div class="destination-name">Mekong Delta</div>
                     </div>
@@ -3079,7 +3087,7 @@
             <h2 class="text-center section-reveal">10-Day Detailed Itinerary</h2>
             <p class="text-center opacity-75 mb-5 section-reveal">A carefully crafted journey through Vietnam's greatest experiences</p>
             <div style="text-align:center;margin-bottom:2rem;">
-                <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/tour-map-auv10.jpg" alt="AUV10 Tour Map - Vietnam 10 Days" style="max-width:500px;width:100%;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+                <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/tour-map-auv10.jpg?width=1200&quality=80" alt="AUV10 Tour Map - Vietnam 10 Days" style="max-width:500px;width:100%;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.1);">
             </div>
             <div class="itinerary-container">
                 <div class="accordion">
@@ -3342,56 +3350,56 @@
             <h2 class="text-center section-reveal">Gallery Highlights</h2>
             <p class="text-center opacity-75 mb-5 section-reveal">A visual journey through Vietnam's beauty</p>
             <div class="gallery-grid" data-stagger-group>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-mekong-lotus.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-mekong-lotus.jpg" alt="Mekong Delta">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-mekong-lotus.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-mekong-lotus.jpg?width=800&quality=70" alt="Mekong Delta">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hoian-sunset.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hoian-sunset.jpg" alt="Hoi An">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hoian-sunset.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hoian-sunset.jpg?width=800&quality=70" alt="Hoi An">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hanoi-street.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hanoi-street.jpg" alt="Hanoi">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hanoi-street.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hanoi-street.jpg?width=800&quality=70" alt="Hanoi">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-coconut-boat.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-coconut-boat.jpg" alt="Coconut Boat">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-coconut-boat.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-coconut-boat.jpg?width=800&quality=70" alt="Coconut Boat">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hanoi-cyclo.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hanoi-cyclo.jpg" alt="Cyclo">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hanoi-cyclo.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hanoi-cyclo.jpg?width=800&quality=70" alt="Cyclo">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hoian-street.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hoian-street.jpg" alt="Hoi An Old Town">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hoian-street.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hoian-street.jpg?width=800&quality=70" alt="Hoi An Old Town">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-halong-bay.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-halong-bay.jpg" alt="Halong Bay">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-halong-bay.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-halong-bay.jpg?width=800&quality=70" alt="Halong Bay">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-halong-cruise.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-halong-cruise.jpg" alt="Ha Long Cruise">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-halong-cruise.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-halong-cruise.jpg?width=800&quality=70" alt="Ha Long Cruise">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
                 </div>
-                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hcmc-temple.jpg">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hcmc-temple.jpg" alt="Ho Chi Minh City">
+                <div class="gallery-item" data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hcmc-temple.jpg?width=1600&quality=80">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hcmc-temple.jpg?width=800&quality=70" alt="Ho Chi Minh City">
                     <div class="gallery-overlay">
                         <div class="gallery-icon">🔍</div>
                     </div>
@@ -3418,7 +3426,7 @@
             <p class="text-center opacity-75 mb-5 section-reveal">Expert-crafted itineraries with personalized service and trusted local guides</p>
             <div style="text-align:center;margin-bottom:3rem;">
                 <div class="living-photo-frame" style="max-width:700px;margin:0 auto;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,0.15);aspect-ratio:1734/743;">
-                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/live-why-trust-banner-poster.jpg" alt="Why MyVivaTour - Trust & Excellence" width="1280" height="548" style="width:100%;height:100%;object-fit:cover;">
+                    <img loading="lazy" decoding="async" src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/live-why-trust-banner-poster.jpg?width=800&quality=70" alt="Why MyVivaTour - Trust & Excellence" width="1280" height="548" style="width:100%;height:100%;object-fit:cover;">
                     <video class="living-photo" muted loop playsinline preload="none" aria-hidden="true"
                            data-src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/live-why-trust-banner.mp4"
                            onplaying="this.parentElement.classList.add('lp-on')"></video>
@@ -3602,13 +3610,13 @@
 
             <div class="testimonials-grid" data-stagger-group>
                 <a href="https://www.facebook.com/myvivatour/reviews/?id=61566612697838&sk=reviews" target="_blank" rel="noopener" class="testimonial-card" style="text-decoration:none;">
-                    <img src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/review-mohit-jain.jpg" alt="Mohit Jain's 5-star Facebook review of MyVivaTour - 11 people tour to Hanoi, Sapa, Halong Bay" loading="lazy">
+                    <img src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/review-mohit-jain.jpg?width=900&quality=80" alt="Mohit Jain's 5-star Facebook review of MyVivaTour - 11 people tour to Hanoi, Sapa, Halong Bay" loading="lazy">
                 </a>
                 <a href="https://www.facebook.com/myvivatour/reviews/?id=61566612697838&sk=reviews" target="_blank" rel="noopener" class="testimonial-card" style="text-decoration:none;">
-                    <img src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/review-ma-luisa-camacho.jpg" alt="Ma Luisa Camacho's 5-star Facebook review of MyVivaTour - 5 seniors Vietnam tour perfect 10 score" loading="lazy">
+                    <img src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/review-ma-luisa-camacho.jpg?width=900&quality=80" alt="Ma Luisa Camacho's 5-star Facebook review of MyVivaTour - 5 seniors Vietnam tour perfect 10 score" loading="lazy">
                 </a>
                 <a href="https://www.facebook.com/myvivatour/reviews/?id=61566612697838&sk=reviews" target="_blank" rel="noopener" class="testimonial-card" style="text-decoration:none;">
-                    <img src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/review-nemi-esangga.jpg" alt="Nemi Narvaez Esangga's 5-star Facebook review of MyVivaTour - 18 days Vietnam adventure group of five" loading="lazy">
+                    <img src="https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/review-nemi-esangga.jpg?width=900&quality=80" alt="Nemi Narvaez Esangga's 5-star Facebook review of MyVivaTour - 18 days Vietnam adventure group of five" loading="lazy">
                 </a>
             </div>
             <div style="text-align:center;margin-top:2rem;">
@@ -3627,11 +3635,9 @@
 
             <div class="pricing-main">
                 <div class="pricing-header">
-                    <div class="pricing-badge">🔥 Most Popular — 12 booked this week</div>
+                    <div class="pricing-badge">🔥 Most Popular</div>
                     <h3>Base Package</h3>
-                    <div class="price-display">$2,099 <span style="font-size: 1.5rem;">AUD</span></div>
-                    <div class="price-old-text">Was $2,350</div>
-                    <div class="savings">Save $251!</div>
+                    <div class="price-display">$2,099 <span style="font-size: 1.5rem;">AUD</span> <span class="price-unit">per person</span></div>
                     <div class="price-guarantee" id="priceGuarantee"></div>
                 </div>
 
@@ -3713,7 +3719,7 @@
                     <thead>
                         <tr style="background:var(--dark);color:#fff;">
                             <th scope="col" style="padding:0.75rem 1rem;text-align:left;font-weight:600;">Package</th>
-                            <th scope="col" style="padding:0.75rem 1rem;text-align:center;font-weight:600;">Price</th>
+                            <th scope="col" style="padding:0.75rem 1rem;text-align:center;font-weight:600;">Price per person</th>
                             <th scope="col" style="padding:0.75rem 1rem;text-align:center;font-weight:600;">Hotels</th>
                             <th scope="col" style="padding:0.75rem 1rem;text-align:center;font-weight:600;">Cruise</th>
                             <th scope="col" style="padding:0.75rem 1rem;text-align:center;font-weight:600;">Guide</th>
@@ -3769,7 +3775,7 @@
             <h2 class="text-center section-reveal">Stories from the Road</h2>
             <p class="text-center opacity-75 mb-5 section-reveal">Real journeys, real emotions — straight from our travellers</p>
             <div class="blog-card">
-                <div class="blog-card-image" style="background-image:url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/gallery-hoian-sunset.jpg')"></div>
+                <div class="blog-card-image" style="background-image:url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/gallery-hoian-sunset.jpg?width=800&quality=70')"></div>
                 <div class="blog-card-content">
                     <span class="blog-tag">Traveler Story</span>
                     <div class="blog-meta">
@@ -3896,7 +3902,7 @@
     </section>
 
     <!-- Highlights Section — placed right before booking form so trust/value lands at the commitment moment -->
-    <section class="highlights section" id="highlights" style="background:linear-gradient(rgba(17,24,39,0.88),rgba(17,24,39,0.88)),url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/object/public/landing-images/escape/hero-halong-cruise.jpg') center/cover no-repeat;color:white;">
+    <section class="highlights section" id="highlights" style="background:linear-gradient(rgba(17,24,39,0.88),rgba(17,24,39,0.88)),url('https://tnwelgvypmhhksqwnfmr.supabase.co/storage/v1/render/image/public/landing-images/escape/hero-halong-cruise.jpg?width=1280&quality=60') center/cover no-repeat;color:white;">
         <div class="container">
             <h2 class="text-center section-reveal" style="color:white;">Why Choose This Tour?</h2>
             <p class="text-center opacity-75 mb-5 section-reveal">Everything you need for an unforgettable Vietnam experience</p>
@@ -4135,6 +4141,7 @@
                 </div>
             </div>
             <div class="copyright">
+                <p class="page-updated">Prices and tour details last updated: 30 November 2026</p>
                 <p>&copy; 2026 MyVivaTour. All rights reserved. | <a href="#" onclick="document.getElementById('privacyModal').style.display='flex';return false;" style="color: var(--primary-text); text-decoration: none;">Privacy Policy</a> | <a href="#" onclick="document.getElementById('termsModal').style.display='flex';return false;" style="color: var(--primary-text); text-decoration: none;">Terms & Conditions</a></p>
             </div>
         </div>
@@ -4144,37 +4151,37 @@
     <div id="privacyModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:10000;justify-content:center;align-items:center;padding:1rem;" onclick="if(event.target===this)this.style.display='none'">
         <div style="background:white;max-width:700px;width:100%;max-height:85vh;overflow-y:auto;border-radius:16px;padding:2.5rem;position:relative;">
             <button onclick="document.getElementById('privacyModal').style.display='none'" style="position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.5rem;cursor:pointer;color:#6B7280;">✕</button>
-            <h2 style="font-family:'Playfair Display',serif;color:var(--dark);margin-bottom:1.5rem;">Privacy Policy</h2>
+            <p class="legal-title" style="font-family:'Playfair Display',serif;color:var(--dark);margin-bottom:1.5rem;">Privacy Policy</p>
             <p style="color:var(--text-light);margin-bottom:1.5rem;font-size:0.9rem;">Last updated: March 7, 2026</p>
             <div style="color:var(--text-dark);line-height:1.8;font-size:0.95rem;">
                 <p><strong>MyVivaTour</strong> ("we", "our", "us") operates travel services and uses Facebook Messenger to communicate with customers. This Privacy Policy explains how we collect, use, and protect your information.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">1. Information We Collect</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">1. Information We Collect</p>
                 <ul style="padding-left:1.5rem;margin-bottom:1rem;">
                     <li><strong>Contact Information:</strong> Name, email address, phone number, WhatsApp number provided during conversations.</li>
                     <li><strong>Messenger Data:</strong> Messages sent to our Facebook Page via Messenger, including text and attachments.</li>
                     <li><strong>Travel Preferences:</strong> Destination interests, travel dates, group size, and special requirements you share with us.</li>
                 </ul>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">2. How We Use Your Information</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">2. How We Use Your Information</p>
                 <ul style="padding-left:1.5rem;margin-bottom:1rem;">
                     <li>Respond to your travel inquiries and provide personalized tour recommendations.</li>
                     <li>Process and manage tour bookings.</li>
                     <li>Send booking confirmations and travel updates.</li>
                     <li>Improve our services and customer experience.</li>
                 </ul>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">3. Data Storage & Security</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">3. Data Storage & Security</p>
                 <p>Your data is stored securely using Google Workspace services. We implement appropriate security measures to protect your personal information against unauthorized access, alteration, or destruction.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">4. Third-Party Services</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">4. Third-Party Services</p>
                 <p>We use Facebook/Meta (Messenger platform) and Google (data storage). These services have their own privacy policies.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">5. Data Sharing</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">5. Data Sharing</p>
                 <p>We do not sell, trade, or rent your personal information to third parties. We may share your information only with tour operators and service providers necessary to fulfill your booking.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">6. Your Rights</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">6. Your Rights</p>
                 <ul style="padding-left:1.5rem;margin-bottom:1rem;">
                     <li>Request access to your personal data.</li>
                     <li>Request correction or deletion of your data.</li>
                     <li>Opt out of marketing communications.</li>
                     <li>Request data portability.</li>
                 </ul>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">7. Contact Us</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">7. Contact Us</p>
                 <p>For privacy-related questions: <a href="mailto:myvivatourvn@gmail.com" style="color:var(--primary-text);">myvivatourvn@gmail.com</a></p>
             </div>
         </div>
@@ -4184,34 +4191,34 @@
     <div id="termsModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:10000;justify-content:center;align-items:center;padding:1rem;" onclick="if(event.target===this)this.style.display='none'">
         <div style="background:white;max-width:700px;width:100%;max-height:85vh;overflow-y:auto;border-radius:16px;padding:2.5rem;position:relative;">
             <button onclick="document.getElementById('termsModal').style.display='none'" style="position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.5rem;cursor:pointer;color:#6B7280;">✕</button>
-            <h2 style="font-family:'Playfair Display',serif;color:var(--dark);margin-bottom:1.5rem;">Terms & Conditions</h2>
+            <p class="legal-title" style="font-family:'Playfair Display',serif;color:var(--dark);margin-bottom:1.5rem;">Terms & Conditions</p>
             <p style="color:var(--text-light);margin-bottom:1.5rem;font-size:0.9rem;">Last updated: March 7, 2026</p>
             <div style="color:var(--text-dark);line-height:1.8;font-size:0.95rem;">
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">1. Booking & Payment</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">1. Booking & Payment</p>
                 <ul style="padding-left:1.5rem;margin-bottom:1rem;">
                     <li>A non-refundable deposit of 30% is required to confirm your booking.</li>
                     <li>Full payment must be received at least 30 days prior to departure.</li>
                     <li>All prices are quoted in Australian Dollars (AUD) and are subject to change without notice until booking is confirmed.</li>
                     <li>Payment can be made via bank transfer, credit card, or PayPal.</li>
                 </ul>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">2. Cancellation & Refund Policy</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">2. Cancellation & Refund Policy</p>
                 <ul style="padding-left:1.5rem;margin-bottom:1rem;">
                     <li>More than 60 days before departure: Full refund minus deposit.</li>
                     <li>30–60 days before departure: 50% refund of total tour cost.</li>
                     <li>Less than 30 days before departure: No refund.</li>
                     <li>MyVivaTour reserves the right to cancel a tour due to insufficient participants or force majeure. In such cases, a full refund or alternative date will be offered.</li>
                 </ul>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">3. Travel Insurance</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">3. Travel Insurance</p>
                 <p>Travel insurance is strongly recommended for all passengers. MyVivaTour is not liable for any loss, injury, or damage during the tour. Passengers are responsible for obtaining adequate travel and health insurance.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">4. Passports & Visas</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">4. Passports & Visas</p>
                 <p>Passengers are responsible for ensuring valid passports (minimum 6 months validity) and any required visas. MyVivaTour can assist with visa guidance but is not responsible for visa-related issues.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">5. Itinerary Changes</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">5. Itinerary Changes</p>
                 <p>MyVivaTour reserves the right to modify the itinerary due to weather, safety concerns, local conditions, or other unforeseen circumstances. Alternative arrangements of equal or greater value will be provided where possible.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">6. Liability</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">6. Liability</p>
                 <p>MyVivaTour acts as a travel organizer and uses third-party suppliers (hotels, airlines, transport). We are not liable for any injury, loss, delay, or damage caused by these suppliers or circumstances beyond our control.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">7. Health & Fitness</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">7. Health & Fitness</p>
                 <p>Some tour activities may require a reasonable level of fitness. Passengers must disclose any medical conditions or special requirements at the time of booking.</p>
-                <h3 style="margin:1.5rem 0 0.5rem;color:var(--dark);">8. Contact</h3>
+                <p class="legal-h" style="margin:1.5rem 0 0.5rem;color:var(--dark);">8. Contact</p>
                 <p>For questions about these terms: <a href="mailto:myvivatourvn@gmail.com" style="color:var(--primary-text);">myvivatourvn@gmail.com</a> | WhatsApp: <a href="https://wa.me/84974036614" style="color:var(--primary-text);">+84 974 036 614</a></p>
             </div>
         </div>
@@ -4228,7 +4235,7 @@
 
     <!-- Mobile Sticky Book Now Bar -->
     <div class="mobile-book-bar" id="mobileBookBar">
-        <div class="bar-price">From <span id="mobileBarPrice">$2,099 AUD</span></div>
+        <div class="bar-price">From <span id="mobileBarPrice">$2,099 AUD pp</span></div>
         <a class="bar-btn" href="#booking" onclick="event.preventDefault();smoothScroll('booking');">Book Now →</a>
     </div>
 
@@ -4262,7 +4269,6 @@
             currency: 'AUD',
             base: {
                 current: 2099,
-                original: 2350,
             },
             upgrades: {
                 super4Star: 290,
@@ -4276,8 +4282,6 @@
                 banaHills: 65,
             }
         };
-        // Auto-calculate savings
-        PRICE_CONFIG.base.savings = PRICE_CONFIG.base.original - PRICE_CONFIG.base.current;
 
         function applyPrices() {
             const c = PRICE_CONFIG;
@@ -4285,17 +4289,11 @@
 
             // Hero price badge
             const heroBadge = document.querySelector('.price-badge');
-            if (heroBadge) heroBadge.innerHTML = `From <span class="price-old">${fmt(c.base.original)}</span> ${fmt(c.base.current)} ${c.currency}`;
+            if (heroBadge) heroBadge.innerHTML = `From ${fmt(c.base.current)} ${c.currency} <span class="price-unit">per person</span>`;
 
             // Pricing section
             const priceDisplay = document.querySelector('.price-display');
-            if (priceDisplay) priceDisplay.innerHTML = `${fmt(c.base.current)} <span style="font-size: 1.5rem;">${c.currency}</span>`;
-
-            const priceOld = document.querySelector('.price-old-text');
-            if (priceOld) priceOld.textContent = `Was ${fmt(c.base.original)}`;
-
-            const savings = document.querySelector('.savings');
-            if (savings) savings.textContent = `Save ${fmt(c.base.savings)}!`;
+            if (priceDisplay) priceDisplay.innerHTML = `${fmt(c.base.current)} <span style="font-size: 1.5rem;">${c.currency}</span> <span class="price-unit">per person</span>`;
 
             // Upgrade cards
             const upgradeCards = document.querySelectorAll('.upgrade-card');
@@ -4321,14 +4319,13 @@
             setupIntersectionObserver();
             setupGallery();
             setupScrollListener();
-            setupCountUp();
             setupHeroParallax();
             setupActiveNavLink();
             setupLivingPhotos();
             // Sync mobile bar price with PRICE_CONFIG
             var mbp = document.getElementById('mobileBarPrice');
             if (mbp && typeof PRICE_CONFIG !== 'undefined') {
-                mbp.textContent = '$' + PRICE_CONFIG.base.current.toLocaleString() + ' ' + PRICE_CONFIG.currency;
+                mbp.textContent = '$' + PRICE_CONFIG.base.current.toLocaleString() + ' ' + PRICE_CONFIG.currency + ' pp';
             }
             // Price guarantee: next month
             var pg = document.getElementById('priceGuarantee');
@@ -4435,46 +4432,6 @@
             document.querySelectorAll(selector).forEach(el => observer.observe(el));
         }
 
-        // Stat count-up animation (Phase 02).
-        // Animates numbers 0 → data-target over 1.2s with easeOutCubic.
-        // Reduced-motion: shows final value immediately, no animation.
-        // Width pinned via .count-up { font-variant-numeric: tabular-nums } → CLS=0.
-        function setupCountUp() {
-            const els = document.querySelectorAll('.count-up');
-            if (!els.length) return;
-            const format = (n, d) => d > 0 ? n.toFixed(d) : Math.round(n).toString();
-
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                els.forEach(el => {
-                    el.textContent = format(parseFloat(el.dataset.target), parseInt(el.dataset.decimals || '0', 10));
-                });
-                return;
-            }
-
-            const animate = (el) => {
-                const target = parseFloat(el.dataset.target);
-                const decimals = parseInt(el.dataset.decimals || '0', 10);
-                const duration = 1200;
-                const start = performance.now();
-                const frame = (now) => {
-                    const t = Math.min((now - start) / duration, 1);
-                    const eased = 1 - Math.pow(1 - t, 3); // easeOutCubic
-                    el.textContent = format(target * eased, decimals);
-                    if (t < 1) requestAnimationFrame(frame);
-                    else el.textContent = format(target, decimals);
-                };
-                requestAnimationFrame(frame);
-            };
-
-            const obs = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (!entry.isIntersecting) return;
-                    animate(entry.target);
-                    obs.unobserve(entry.target);
-                });
-            }, { threshold: 0.3 });
-            els.forEach(el => obs.observe(el));
-        }
 
         // Living-photo loops: lazy-load + play only while near the viewport, pause offscreen.
         // Video bytes are never fetched on initial load (preload="none", src set on first approach).
